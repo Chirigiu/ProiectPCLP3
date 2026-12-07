@@ -70,7 +70,7 @@ class BookingService:
         return ''.join(random.choice(caractere) for _ in range(16))
 
     def efectueaza_rezervare(self, flight_id: int, nume: str, email: str, locuri: int = 1) -> tuple[bool, str, Optional[str]]:
-        # 1. Validare date introduse (Ciuca Diana-Maria)
+        # 1. Validare date introduse 
         if not nume or not nume.strip():
             return False, "Numele pasagerului este obligatoriu!", None
         
